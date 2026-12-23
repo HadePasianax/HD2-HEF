@@ -41,3 +41,6 @@ Check the latest session's `game/mod-hade.hef.log` for `Helldivers Extension Fra
 From the source root on Windows, run `./scripts/build.ps1 -Zig C:/path/to/zig.exe` in PowerShell. The release uses Zig 0.17.0 targeting Windows x64 and the included SDK 20 headers. Run `python scripts/package.py` to create the installable ZIP in `dist`.
 
 See [LICENSE](LICENSE) and [third-party notices](THIRD-PARTY-NOTICES.md) for the GPL-3.0 framework, Explosives Library attribution and bundled SDK terms.
+
+## AI Disclosure
+ChatGPT 6.3 Astra and 6.1 Sol were used in the development, research, testing, and documentation for HEF
