@@ -4,6 +4,10 @@ Build from the main branch source checkout. The player release ZIP contains the 
 
 ## Full lab sources
 
+[Download Content Filtering Lab dev.60 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Content-Filtering-Lab-0.1.0-dev.60.zip) · [Download Status Lab dev.49 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Status-Lab-0.1.0-dev.49.zip)
+
+Install HEF 0.1.0 separately. Import the desired lab ZIP into HellForge, enable both mods and restart.
+
 The same build command also compiles [Content Filtering Lab](content-lab/README.md) and [Status Lab](status-lab/README.md) into their own folders under build. Choose **one** example alongside HEF per test. The controls below are for the smaller training mod only.
 
 ## Run it

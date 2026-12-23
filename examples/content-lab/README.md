@@ -1,5 +1,11 @@
 # Content Filtering Lab · dev.60
 
+[Download Content Filtering Lab dev.60 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Content-Filtering-Lab-0.1.0-dev.60.zip) · [Required HEF 0.1.0 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HD2-HEF-0.1.0.zip)
+
+Import both ZIPs separately in HellForge, enable both mods and restart. Skip compilation when using the downloads.
+
+## Building from source and testing
+
 This is the full F1 test mod for HEF 0.1.0. [Build from the repository root](../README.md) and install only `build/hade.hef-content-lab` alongside HEF for this test. Keep a backup of your loadout. This lab registers new items and installs conditional rules automatically. F1 opens the menu on the ship.
 
 ## Read the code in this order

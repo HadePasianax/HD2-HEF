@@ -1,5 +1,11 @@
 # Status Lab · dev.49
 
+[Download Status Lab dev.49 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Status-Lab-0.1.0-dev.49.zip) · [Required HEF 0.1.0 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HD2-HEF-0.1.0.zip)
+
+Import both ZIPs separately in HellForge, enable both mods and restart. Skip compilation when using the downloads.
+
+## Building from source and testing
+
 This is the full gameplay test mod. [Build from the repository root](../README.md) and install `build/hade.hef-status-lab` alongside HEF 0.1.0. Run separately from the training mod. Both use the same native hooks. Use a test profile and start solo. These actions can kill your character, affect teammates and change saved local sample balances.
 
 | Input | Test |

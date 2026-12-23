@@ -43,6 +43,10 @@ Start with [the developer guide](docs/DEVELOPERS.md), [all 53 API calls](docs/AP
 - [Content Filtering Lab](examples/content-lab/README.md) demonstrates a reusable F1 overlay, weapon and stratagem replacement, selection persistence, outfit, booster and pattern filters, mission rules and squad synchronization.
 - [Status Lab](examples/status-lab/README.md) demonstrates Frostbite, incendiary wire, grenade impacts, sample controls, dispatches and a planet-specific movement bonus.
 
+[Download Content Filtering Lab dev.60 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Content-Filtering-Lab-0.1.0-dev.60.zip) · [Download Status Lab dev.49 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Status-Lab-0.1.0-dev.49.zip)
+
+Install HEF 0.1.0 separately. Import the desired lab ZIP into HellForge, enable both mods and restart.
+
 The labs are optional developer tools. They can alter loadouts, sample balances and mission gameplay. Keep them out of regular player installations.
 
 ## Building and licensing
