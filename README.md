@@ -1,0 +1,43 @@
+# Helldivers Extension Framework (HEF)
+
+HEF 0.1.0 gives HellForge mods a shared way to add effects, update the Galactic War interface, work with local samples and change which items or missions players can select.
+
+**[Download HEF 0.1.0](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HD2-HEF-0.1.0.zip)** · [Developer guide](docs/DEVELOPERS.md) · [Report an issue](https://github.com/HadePasianax/HD2-HEF/issues)
+
+## For players
+
+1. Use HellForge with SDK 20 support and game build 25480438. HEF checks the game build at startup.
+2. Import the release ZIP through HellForge and enable **Helldivers Extension Framework**. For manual installation, extract it into a single folder under HellForge's `mods` directory. The manifest and `hef.dll` belong together at the top of that folder.
+3. Enable the mod that requires HEF and restart the game. Remove older HEF copies before updating. Back up custom settings first.
+
+Mods supply the gameplay features and controls. HEF has no F1 test menu. Neither testing lab is required. If another mod specifically requires Explosives Library, keep that dependency. HEF does not provide its custom explosion ID API.
+
+## What mods can do
+
+| Feature | Example |
+| --- | --- |
+| Status effects and editor support | Register a timed effect and expose its settings in the HellForge editor. |
+| Ground effects and hazards | Leave a temporary patch at an impact site or place a hazard that reacts to movement. |
+| Dispatches and planet effects | Publish a message under Z or show a planet modifier under C and apply it during missions. |
+| Local sample inventory | Check the player's balance and spend samples on a mod upgrade. |
+| Equipment and operation filters | Swap a weapon variant, hide a conflicting stratagem or restrict mission layouts. |
+
+## Multiplayer
+
+Use matching HEF and gameplay mod versions on all participating machines. Each mod chooses its filtering policy. Local rules only affect your machine. Host rules share definitions. Squad rules can also react to teammates' choices. The host resolves conflicting picks in the order it observes them and wins ties. Network delay can affect close selections.
+
+## Local data and removal
+
+HEF tracks local samples by default and restores saved balances into the native session inventory. It does not edit the HellForge backend or teammates' accounts. The default folder is `userdata/environment/Local/Hade/HEF/default` under HellForge. Keep `sample-state.json` and `sample-journal.jsonl` together when backing up. Close the game first. For multiple profiles, choose a distinct `storage_slot` in `hef.ini` before starting each profile. Use lowercase letters, digits, underscores or hyphens.
+
+To uninstall, switch back to standard equipment, close the game and disable dependent mods before removing HEF. Local balances stop being restored when HEF is disabled. Keep your backup for later use.
+
+## Troubleshooting
+
+Check the latest session's `game/mod-hade.hef.log` for `Helldivers Extension Framework 0.1.0`. If missing, check the mod loader log for duplicate copies or a build mismatch. For filtering problems, set `content=1` under `[diagnostics]` in `hef.ini` and restart. Restore it to zero after testing. Report the versions, host or guest role, exact steps, and relevant log lines with account IDs and local paths removed.
+
+## Building and licensing
+
+From the source root on Windows, run `./scripts/build.ps1 -Zig C:/path/to/zig.exe` in PowerShell. The release uses Zig 0.17.0 targeting Windows x64 and the included SDK 20 headers. Run `python scripts/package.py` to create the installable ZIP in `dist`.
+
+See [LICENSE](LICENSE) and [third-party notices](THIRD-PARTY-NOTICES.md) for the GPL-3.0 framework, Explosives Library attribution and bundled SDK terms.

@@ -1,0 +1,79 @@
+{
+  "repository": "SkyeShade/HellForge",
+  "ref": "v0.5.0-beta",
+  "sdk": 20,
+  "headers": [
+    {
+      "name": "bts_mod.h",
+      "git_blob_sha": "4ddb0df3fb1bd9c0ea75b2b8e4d88f896cce8d06",
+      "url": "https://raw.githubusercontent.com/SkyeShade/HellForge/v0.5.0-beta/native/mod-sdk/bts_mod.h",
+      "sha256": "3bd4fea87cc52d4055a35bad9006c5f52dfb3451c17ebeb96711f123c421558f"
+    },
+    {
+      "name": "hellforge_components.h",
+      "git_blob_sha": "e7da907290982766ac921bcf472be93b8211e877",
+      "url": "https://raw.githubusercontent.com/SkyeShade/HellForge/v0.5.0-beta/native/mod-sdk/hellforge_components.h",
+      "sha256": "7836aef6ae1e9ed5120adc579290d02961c1354b95868f0293dc8a3a1f234b57"
+    },
+    {
+      "name": "hellforge_content.h",
+      "git_blob_sha": "5d547a5ad356668210cd21082b996a98c57576bc",
+      "url": "https://raw.githubusercontent.com/SkyeShade/HellForge/v0.5.0-beta/native/mod-sdk/hellforge_content.h",
+      "sha256": "e2661f6f043848085a9c472b6340b468e19b650fafb379f5422ca4a6eaa22b3a"
+    },
+    {
+      "name": "hellforge_customization.h",
+      "git_blob_sha": "a0cdb822fbf006c0bf8205ce39d295059dbb08fd",
+      "url": "https://raw.githubusercontent.com/SkyeShade/HellForge/v0.5.0-beta/native/mod-sdk/hellforge_customization.h",
+      "sha256": "472b4aa6c08affae8d7ad64f5f4925b8f2a2f4c222b2ff2faa98c5cb51d940a0"
+    },
+    {
+      "name": "hellforge_functions.h",
+      "git_blob_sha": "8ea98683879c27f93bef6dbdbeb0b9c4bb3a4037",
+      "url": "https://raw.githubusercontent.com/SkyeShade/HellForge/v0.5.0-beta/native/mod-sdk/hellforge_functions.h",
+      "sha256": "a9a8a82439e9d9fe5149d57035b13554518ff587092abfa910b41debae74c1bf"
+    },
+    {
+      "name": "hellforge_globals.h",
+      "git_blob_sha": "89b1b6410f1dd427853b7ff0ec546b3d29d64ed6",
+      "url": "https://raw.githubusercontent.com/SkyeShade/HellForge/v0.5.0-beta/native/mod-sdk/hellforge_globals.h",
+      "sha256": "52186d59ad75a5e0f6cfa601d9bfc9faa5e8a6e9542d2e4992ff9ec2c6bf4df0"
+    },
+    {
+      "name": "hellforge_lua.h",
+      "git_blob_sha": "eaf395f708c1ab4c9bffd2d09ba3abea1702a801",
+      "url": "https://raw.githubusercontent.com/SkyeShade/HellForge/v0.5.0-beta/native/mod-sdk/hellforge_lua.h",
+      "sha256": "fd4b55037ac2d56e8f9836889fb86879cde21a4d5036aa23fa796fc15fbed370"
+    },
+    {
+      "name": "hellforge_mod.h",
+      "git_blob_sha": "8ebff2306a86d69e963c0f424669c5183b33c6b4",
+      "url": "https://raw.githubusercontent.com/SkyeShade/HellForge/v0.5.0-beta/native/mod-sdk/hellforge_mod.h",
+      "sha256": "91005938101737c189366b311ba5cebb979eacd23ccc6e92d2131085de5464cf"
+    },
+    {
+      "name": "hellforge_net.h",
+      "git_blob_sha": "35080884968f712fdebea2af0f1ccf2649891146",
+      "url": "https://raw.githubusercontent.com/SkyeShade/HellForge/v0.5.0-beta/native/mod-sdk/hellforge_net.h",
+      "sha256": "555fcb24f2639cb08f836633922a5165af16326395d1f2fa2e60d37ca98f07ee"
+    },
+    {
+      "name": "hellforge_overlay.h",
+      "git_blob_sha": "1fe904e8284324bf02e3a0d966a88958678c9cc3",
+      "url": "https://raw.githubusercontent.com/SkyeShade/HellForge/v0.5.0-beta/native/mod-sdk/hellforge_overlay.h",
+      "sha256": "6079087dcc76701fb17279c46634327e83724e79920af7abbcadd688706c75b5"
+    },
+    {
+      "name": "hellforge_rpcs.h",
+      "git_blob_sha": "6332457478d69ca8d06e5778cc2aa9e8e869e1b7",
+      "url": "https://raw.githubusercontent.com/SkyeShade/HellForge/v0.5.0-beta/native/mod-sdk/hellforge_rpcs.h",
+      "sha256": "838aa5d7e0ed1b4dc7fe4c0330f889bb888569286c07829b4c8d3bcad27860a1"
+    },
+    {
+      "name": "hellforge_ui.h",
+      "git_blob_sha": "5e1bff59ddd24cf33d63f325077cf31c8dd872d1",
+      "url": "https://raw.githubusercontent.com/SkyeShade/HellForge/v0.5.0-beta/native/mod-sdk/hellforge_ui.h",
+      "sha256": "697fbba1a9f8dc615d315ec235c711e7a261d3d0d935dc8fd916637e566002dc"
+    }
+  ]
+}

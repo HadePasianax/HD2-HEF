@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "hade.hef",
+  "name": "Helldivers Extension Framework",
+  "version": "0.1.0",
+  "description": "Shared APIs for status effects, hazards, ground effects, local samples, Dispatches, planet effects and content filtering.",
+  "icon": "icon.png",
+  "gameplay": true,
+  "code": {
+    "dll": "hef.dll",
+    "sdk": 20,
+    "prebuilt": true,
+    "game": "25480438"
+  }
+}
