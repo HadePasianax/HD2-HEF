@@ -36,6 +36,15 @@ To uninstall, switch back to standard equipment, close the game and disable depe
 
 Check the latest session's `game/mod-hade.hef.log` for `Helldivers Extension Framework 0.1.0`. If missing, check the mod loader log for duplicate copies or a build mismatch. For filtering problems, set `content=1` under `[diagnostics]` in `hef.ini` and restart. Restore it to zero after testing. Report the versions, host or guest role, exact steps, and relevant log lines with account IDs and local paths removed.
 
+## For mod developers
+
+Start with [the developer guide](docs/DEVELOPERS.md), [all 53 API calls](docs/API.md) or [the runnable training mod](examples/README.md). The source tree includes two full development labs.
+
+- [Content Filtering Lab](examples/content-lab/README.md) demonstrates a reusable F1 overlay, weapon and stratagem replacement, selection persistence, outfit, booster and pattern filters, mission rules and squad synchronization.
+- [Status Lab](examples/status-lab/README.md) demonstrates Frostbite, incendiary wire, grenade impacts, sample controls, dispatches and a planet-specific movement bonus.
+
+The labs are optional developer tools. They can alter loadouts, sample balances and mission gameplay. Keep them out of regular player installations.
+
 ## Building and licensing
 
 From the source root on Windows, run `./scripts/build.ps1 -Zig C:/path/to/zig.exe` in PowerShell. The release uses Zig 0.17.0 targeting Windows x64 and the included SDK 20 headers. Run `python scripts/package.py` to create the installable ZIP in `dist`.

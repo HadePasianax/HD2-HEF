@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "hade.hef-status-lab",
+  "name": "HEF Status Lab",
+  "version": "0.1.0-dev.49",
+  "description": "Requires HEF 0.1.0. Test scaling, fire, frostbite, stun clouds, burning ground and host-authorized G-16 Frostbite fields in a solo mission. Optional Vanilla Plus MODS bindings.",
+  "gameplay": true,
+  "code": {
+    "dll": "hef_status_lab.dll",
+    "sdk": 20,
+    "prebuilt": true,
+    "game": "25480438"
+  }
+}

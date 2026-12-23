@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "hade.hef-content-lab",
+  "name": "HEF Content Filtering Lab",
+  "version": "0.1.0-dev.60",
+  "description": "Requires HEF 0.1.0. F1 weapon visibility test on ship.",
+  "gameplay": true,
+  "code": {
+    "dll": "hef_content_lab.dll",
+    "sdk": 20,
+    "prebuilt": true,
+    "game": "25480438"
+  }
+}

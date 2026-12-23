@@ -2,6 +2,29 @@
 
 Build your own Windows x64 HellForge mod using SDK 20. Add the HEF include directory to your compiler search path and list **hade.hef 0.1.0** as a requirement on your download page. Distribute your own mod separately. Players need only one copy of HEF.
 
+## Start here
+
+[Build and run the training mod](../examples/README.md) for a small, reversible example. For the complete test implementations, browse [Status Lab](../examples/status-lab/README.md) and [Content Filtering Lab](../examples/content-lab/README.md).
+
+| Task | Guide |
+|---|---|
+| Find a signature or check a return value | [All 53 API members](API.md) |
+| Register effects, implement Frostbite and expose editor settings | [Statuses](STATUS.md) |
+| Place a field or destructible wire | [Ground effects and hazards](FIELDS.md) |
+| Read a balance, debit once and recover safely | [Samples](SAMPLES.md) |
+| Publish dispatches and apply a planet modifier | [Galactic War](WAR.md) |
+| Make an overclock, hide gear or replace a strike | [Equipment](FILTERING.md) |
+| Restrict missions, layouts and operations | [Map generation](MISSIONS.md) |
+| Decide who controls a rule and test joining players | [Multiplayer](MULTIPLAYER.md) |
+| Plan table use and network traffic | [Limits and performance](LIMITS.md) |
+| Diagnose missing entries, drift and load failures | [Troubleshooting](TROUBLESHOOTING.md) |
+
+## Integration lifecycle
+
+Use your own manifest ID, status namespace, owner tokens, numeric records and save path. Keep identifiers stable across peers and releases. Check game build and SDK before installing native hooks. A matching HEF ABI alone cannot guarantee native mapping compatibility. Register content once during initialization, then perform game operations on the game thread. UI callbacks should only queue work.
+
+On shutdown or disable, reverse active modifiers, remove cards and dispatches, cancel owned fields where possible, restore standard loadouts and release content owners. Keep callbacks and user data valid while registered. Restart the process when changing native-hook mods. Test a clean startup, another mod claiming the same target and a late join before shipping.
+
 ## Connecting
 
 Include [hef_discovery.h](../include/hef_discovery.h). It locates the exports even when HellForge renames a staged DLL. The [status API](../include/hef_status.h) uses ABI 1 and the [content API](../include/hef_content.h) uses ABI 2. Each helper checks the ABI and table size. Treat NULL as unavailable and retry on a later game-thread callback. Never call a missing function pointer. Register editor definitions during initialization when possible. Late registrations can work in gameplay after the editor has already taken its startup snapshot.
@@ -62,7 +85,7 @@ HefStatusId register_example(const HefStatusApi *s) {
 
 Keep the returned nonzero ID and call apply_self on the game thread with an active avatar. HEF IDs belong to the framework. Never pass them into native status functions. For custom effects, keep callback state alive and implement cleanup. For remote self requests, opt in with allow_self and use request_self.
 
-A hazard is a sphere. A ground patch is a cylinder with a finite lifetime. Set the structure size, target mask, dimensions in metres, interval and one payload. Use place_field for a local instance or register_field and place_shared for a matching definition on participating machines. Keep the instance ID for cancel_field. Use outline_ground for debugging.
+A hazard is a sphere. A ground patch is a cylinder with a finite lifetime unless configured as a destructible shared field. Set the structure size, target mask, dimensions in metres, interval and one payload. Use place_field for a local instance or register_field and place_shared for a matching definition on participating machines. Keep the instance ID for cancel_field. Use outline_ground for debugging.
 
 ## Dispatches and planet effects
 

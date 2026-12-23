@@ -1,0 +1,6 @@
+{
+  "format": 1, "id": "training.hef-examples", "name": "HEF API Examples",
+  "version": "0.1.0", "description": "Developer training mod for HEF 0.1.0",
+  "gameplay": true,
+  "code": {"dll": "hef_examples.dll", "sdk": 20, "prebuilt": true, "game": "25480438"}
+}
