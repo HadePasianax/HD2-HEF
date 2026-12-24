@@ -12,7 +12,7 @@ HEF 0.1.0 gives HellForge mods a shared way to add effects, update the Galactic 
 2. Import the release ZIP through HellForge and enable **Helldivers Extension Framework**. For manual installation, extract it into a single folder under HellForge's `mods` directory. The manifest and `hef.dll` belong together at the top of that folder.
 3. Enable the mod that requires HEF and restart the game. Remove older HEF copies before updating. Back up custom settings first.
 
-Mods supply the gameplay features and controls. HEF has no F1 test menu. Neither testing lab is required. If another mod specifically requires Explosives Library, keep that dependency. HEF does not provide its custom explosion ID API.
+HEF alone has no test menu; refer to the example lab mods. Neither testing lab is required. If another mod specifically requires Explosives Library, keep that dependency.
 
 ## What mods can do
 
