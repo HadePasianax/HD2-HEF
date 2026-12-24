@@ -4,7 +4,6 @@
 
 Build from the main branch source checkout. The player release ZIP contains the framework. This separate training mod changes gameplay and registers real test equipment. Use an isolated test profile and disable other labs or mods touching the same equipment and avatar settings.
 
-
 ## Full lab sources
 
 [Download Content Filtering Lab dev.60 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Content-Filtering-Lab-0.1.0-dev.60.zip) Â· [Download Status Lab dev.49 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Status-Lab-0.1.0-dev.49.zip)
