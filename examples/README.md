@@ -1,5 +1,7 @@
 # HEF training mod
 
+**[GNU General Public License v3.0 (GPL-3.0)](../LICENSE)** applies to HEF, Content Filtering Lab, Status Lab and the training example. See [third-party notices](../THIRD-PARTY-NOTICES.md) for bundled components.
+
 Build from the main branch source checkout. The player release ZIP contains the framework. This separate training mod changes gameplay and registers real test equipment. Use an isolated test profile and disable other labs or mods touching the same equipment and avatar settings.
 
 ## Full lab sources

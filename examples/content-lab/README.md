@@ -1,5 +1,7 @@
 # Content Filtering Lab · dev.60
 
+**[GNU General Public License v3.0 (GPL-3.0)](../../LICENSE)** applies to HEF, Content Filtering Lab, Status Lab and the training example. See [third-party notices](../../THIRD-PARTY-NOTICES.md) for bundled components.
+
 [Download Content Filtering Lab dev.60 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Content-Filtering-Lab-0.1.0-dev.60.zip) · [Required HEF 0.1.0 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HD2-HEF-0.1.0.zip)
 
 Import both ZIPs separately in HellForge, enable both mods and restart. Skip compilation when using the downloads.

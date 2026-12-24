@@ -1,5 +1,7 @@
 # Helldivers Extension Framework (HEF)
 
+**[GNU General Public License v3.0 (GPL-3.0)](LICENSE)** applies to HEF, Content Filtering Lab, Status Lab and the training example. See [third-party notices](THIRD-PARTY-NOTICES.md) for bundled components.
+
 HEF 0.1.0 gives HellForge mods a shared way to add effects, update the Galactic War interface, work with local samples and change which items or missions players can select.
 
 **[Download HEF 0.1.0](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HD2-HEF-0.1.0.zip)** · [Developer guide](docs/DEVELOPERS.md) · [Report an issue](https://github.com/HadePasianax/HD2-HEF/issues)
