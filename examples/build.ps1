@@ -22,6 +22,7 @@ New-Item -ItemType Directory -Force $target | Out-Null
 if($EnableSampleSpend){$flags+='-DENABLE_SAMPLE_SPEND'}
 Compile -Arguments @('-shared','examples/demo.c','examples/frostbite.c','-luser32','-o',(Join-Path $target 'hef_examples.dll'))
 Copy-Item -LiteralPath 'examples/hellforge-mod.json' -Destination $target
+Copy-Item -LiteralPath 'examples/assets/HEF_LABS.png' -Destination (Join-Path $target 'icon.png')
 Compile -Arguments @('examples/test_purchase.c','-o',(Join-Path $build 'test_purchase.exe'))
 & (Join-Path $build 'test_purchase.exe')
 if($LASTEXITCODE){throw 'Purchase regression failed'}
@@ -37,5 +38,6 @@ foreach($lab in @('content-lab','status-lab')){
     if($lab -eq 'status-lab'){$files+=Join-Path $source 'src/frostbite.c'}
     Compile -Arguments (@('-shared')+$files+@('-luser32','-o',(Join-Path $folder $info.code.dll)))
     Copy-Item -LiteralPath $manifest -Destination $folder
+    Copy-Item -LiteralPath 'examples/assets/HEF_LABS.png' -Destination (Join-Path $folder 'icon.png')
     Write-Output $folder
 }

@@ -10,5 +10,6 @@
     "sdk": 20,
     "prebuilt": true,
     "game": "25480438"
-  }
+  },
+  "icon": "icon.png"
 }
