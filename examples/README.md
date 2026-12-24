@@ -6,7 +6,7 @@ Build from the main branch source checkout. The player release ZIP contains the 
 
 ## Full lab sources
 
-[Download Content Filtering Lab dev.60 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Content-Filtering-Lab-0.1.0-dev.60.zip) Â· [Download Status Lab dev.49 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Status-Lab-0.1.0-dev.49.zip)
+[Download Content Filtering Lab dev.60 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Content-Filtering-Lab-0.1.0-dev.60.zip) | [Download Status Lab dev.49 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Status-Lab-0.1.0-dev.49.zip)
 
 Install HEF 0.1.0 separately. Import the desired lab ZIP into HellForge, enable both mods and restart.
 
@@ -25,20 +25,20 @@ The same build command also compiles [Content Filtering Lab](content-lab/README.
 
 | Key | On the ship | In a mission |
 |---|---|---|
-| 1 | Request 1.2Ã— scale with an active avatar | Same. Watch the return to baseline after four seconds |
+| 1 | Request 1.2 times normal scale with an active avatar | Same. Watch the return to baseline after four seconds |
 | 2 | Toggle the training dispatch and check Z | Place an outlined Frostbite patch. Walk out and wait for expiry |
 | 3 | Toggle Accelerated Deployment. Check C over Oslo Station | Place incendiary wire. Stand still, then walk through it |
 | 4 | Log all three local sample counts | As host or solo place an EMS sphere. Press again before six seconds to cancel |
-| 5 | Toggle Punisher Plasma / Damped Plasma | â€” |
-| 6 | Toggle Orbital Precision Strike / Training Precision Strike | â€” |
-| 7 | Toggle the three [equipment rules](../docs/FILTERING.md) | â€” |
-| 8 | Toggle [Commando operations and layout filtering](../docs/MISSIONS.md) | â€” |
-| 9 | Toggle local / squad scope for key 7 only | â€” |
+| 5 | Toggle Punisher Plasma / Damped Plasma | Not available |
+| 6 | Toggle Orbital Precision Strike / Training Precision Strike | Not available |
+| 7 | Toggle the three [equipment rules](../docs/FILTERING.md) | Not available |
+| 8 | Toggle [Commando operations and layout filtering](../docs/MISSIONS.md) | Not available |
+| 9 | Toggle local / squad scope for key 7 only | Not available |
 
-For the speed test, enable 3 on each machine before dropping on Oslo Station. Compare the same route with the card off and on. For the squad test, follow the [host and guest checklist](../docs/MULTIPLAYER.md). Keys 5â€“9 wait for the two training copies. The [entry point](demo.c) routes each key by game state.
+For the speed test, enable 3 on each machine before dropping on Oslo Station. Compare the same route with the card off and on. For the squad test, follow the [host and guest checklist](../docs/MULTIPLAYER.md). Keys 5-9 wait for the two training copies. The [entry point](demo.c) routes each key by game state.
 
 **Real spending is disabled by default.** Adding `-EnableSampleSpend` to the build command makes the first activation of 5 charge one common sample for a process-local pass. The debit can survive a restart even though the pass expires. A later swap failure does not refund the pass. Back up the profile first. Rebuild without the switch and recopy to return to the free version.
 
 Before removing the training mod, restore the standard equipment, clear the toggles, close the game and disable the example. The examples use native hooks and callbacks that must remain loaded for the session.
 
-[Developer guide](../docs/DEVELOPERS.md) Â· [Function reference](../docs/API.md) Â· [Troubleshooting](../docs/TROUBLESHOOTING.md)
+[Developer guide](../docs/DEVELOPERS.md) | [Function reference](../docs/API.md) | [Troubleshooting](../docs/TROUBLESHOOTING.md)
