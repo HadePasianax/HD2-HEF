@@ -28,7 +28,7 @@ Compile -Arguments @('examples/test_purchase.c','-o',(Join-Path $build 'test_pur
 if($LASTEXITCODE){throw 'Purchase regression failed'}
 Write-Output $target
 
-foreach($lab in @('content-lab','status-lab')){
+foreach($lab in @('content-lab','status-lab','attachment-lab')){
     $source=Join-Path $root "examples/$lab"
     $manifest=Join-Path $source 'hellforge-mod.json'
     $info=Get-Content -Raw -LiteralPath $manifest | ConvertFrom-Json

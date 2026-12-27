@@ -26,6 +26,11 @@ static void paint_sorted(void *entries,size_t count,size_t width,uintptr_t compa
  }
  uint8_t original[127*24],rows[127*24]={0};
  if(api->read((uintptr_t)entries,original,count*24))return;
+ uint32_t weapon_id=0;
+ if(att_count&&!api->read(frame+16,&weapon_id,4)){
+  AttachmentConfig *config=att_find(weapon_id);
+  if(config){att_cards(frame,original,(unsigned)count,declared,config);return;}
+ }
  uint32_t shown=0,paints=0;
  for(unsigned i=0;i<count;i++){
   uintptr_t item=0;uint32_t id=0;

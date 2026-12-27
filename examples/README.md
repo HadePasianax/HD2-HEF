@@ -6,15 +6,15 @@ Build from the main branch source checkout. The player release ZIP contains the 
 
 ## Full lab sources
 
-[Download Content Filtering Lab dev.60 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Content-Filtering-Lab-0.1.0-dev.60.zip) | [Download Status Lab dev.49 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Status-Lab-0.1.0-dev.49.zip)
+[Download Attachment Lab dev.5 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.1/HEF-Attachment-Lab-0.1.0-dev.5.zip) · [Download Content Filtering Lab dev.61 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.1/HEF-Content-Filtering-Lab-0.1.0-dev.61.zip) | [Download Status Lab dev.49 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.1/HEF-Status-Lab-0.1.0-dev.49.zip)
 
-Install HEF 0.1.0 separately. Import the desired lab ZIP into HellForge, enable both mods and restart.
+Install HEF 0.1.1 separately. Import the desired lab ZIP into HellForge, enable both mods and restart.
 
 The same build command also compiles [Content Filtering Lab](content-lab/README.md) and [Status Lab](status-lab/README.md) into their own folders under build. Choose **one** example alongside HEF per test. The controls below are for the smaller training mod only.
 
 ## Run it
 
-1. On Windows x64 install HEF 0.1.0 for SDK 20 and game build 25480438. Keep one framework copy enabled and load it first.
+1. On Windows x64 install HEF 0.1.1 for SDK 20 and game build 25480438. Keep one framework copy enabled and load it first.
 2. In PowerShell at the repository root run the command below with Zig 0.17.0. It builds the DLL and runs [offline purchase tests](test_purchase.c) against a fake inventory.
 3. Copy the entire `build/training.hef-examples` folder into your HellForge mods directory. Enable **HEF API Examples** and restart. Check the example log for `Training copies ready` on the ship.
 4. Focus the game, hold **Ctrl + Shift** and tap a top-row number. Release the number before pressing again. These are direct test shortcuts. There is no menu. Check `HEF example N accepted=1` for local acceptance, then verify the result in game.

@@ -1,6 +1,6 @@
-# Developing a HellForge mod with HEF 0.1.0
+# Developing a HellForge mod with HEF 0.1.1
 
-Build your own Windows x64 HellForge mod using SDK 20. Add the HEF include directory to your compiler search path and list **hade.hef 0.1.0** as a requirement on your download page. Distribute your own mod separately. Players need only one copy of HEF.
+Build your own Windows x64 HellForge mod using SDK 20. Add the HEF include directory to your compiler search path and list **hade.hef 0.1.1** as a requirement on your download page. Distribute your own mod separately. Players need only one copy of HEF.
 
 ## Start here
 
@@ -94,3 +94,7 @@ Use dispatch with an ID of at least 90000, a time of zero for now and UTF-8 text
 ## Samples
 
 Check sample_journal startup and storage before spending. Read with samples and HEF_SAMPLE_READ. Supply the observed tier balance as expected when adding, setting or spending. On HEF_SAMPLE_STALE, reread and reassess the purchase. On HEF_SAMPLE_UNVERIFIED, inspect the balance before taking further action. Never blindly retry a debit. HEF journals local changes and restores them on startup. The reserved samples_persistent call returns -4. No backend save is supported. Keep rewards and purchase records in your mod and handle interrupted transactions.
+
+## Weapon customization and armor
+
+See [attachment registration and fallback](ATTACHMENTS.md) and [armor passive replacement](PASSIVES.md) for API calls, examples and multiplayer behavior.

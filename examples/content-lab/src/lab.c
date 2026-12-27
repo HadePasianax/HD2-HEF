@@ -123,6 +123,13 @@ static void choose(HfMod*m,int screen,const char*element,void*u){
  if(host_filtering&&service->sync_status(TOKEN)>=2){
   lab_ui_set(owner,screen,"Selection","Text","Host controls filtering. Change rules on the host.");return;
  }
+ if(!strcmp(element,"PassiveSwap")){
+  int on=service->effective_passive(13)!=6;
+  int ok=service->replace_passive(TOKEN,13,6,on);
+  api->log(owner,"CFL passive 13 -> 6 enabled=%d accepted=%d",on,ok);
+  lab_ui_set(owner,screen,"Selection","Text",!ok?"Passive change refused.":on?"Engineering Kit requested. Reopen Armory and check grenade capacity on drop.":"Advanced Filtration restoration requested. Reopen Armory.");
+  return;
+ }
  if(!strcmp(element,"WeaponPaint")||!strcmp(element,"VehiclePaint")){
   unsigned index=!strcmp(element,"VehiclePaint");
   uint32_t kind=index?HEF_CONTENT_VEHICLE_SKIN:HEF_CONTENT_WEAPON_SKIN;
@@ -367,6 +374,7 @@ static void tick(HfMod*m,float dt,void*u){
  if(!menu)label_due=0;
  if(service&&menu&&(command||now>=label_due)){
   label_due=now+100;
+  lab_ui_set(owner,menu,"PassiveSwap","Text",service->effective_passive(13)==6?"Advanced Filtration -> Engineering Kit: ON":"Advanced Filtration -> Engineering Kit: OFF");
   uint32_t state=service->sync_status(TOKEN);
   unsigned visible_mode=!service->hidden(1,variants[0])?1:!service->hidden(1,variants[1])?2:0;
   unsigned display_key=state*8+visible_mode;
@@ -396,6 +404,6 @@ HF_MOD_EXPORT int hellforge_mod_init(const HfApi*a,HfMod*m){
  HfStratagem st={.size=sizeof st,.base=HF_STRATAGEM_ORBITAL_PRECISION_STRIKE,.name="hade/content_lab/precision_copy",.title="Precision Replacement Test"};
  replacement_tests[2]=a->add_stratagem?a->add_stratagem(m,&st):0;
  if(!variants[0]||!variants[1]||!replacement_tests[0]||!replacement_tests[1]||!replacement_tests[2])return 1;
- a->log(m,"Content Lab dev.60 registered copies %u %u; F1 opens menu on ship",variants[0],variants[1]);
+ a->log(m,"Content Lab dev.61 registered copies %u %u; F1 opens menu on ship",variants[0],variants[1]);
  return hf_on_game_thread(m,tick,NULL);
 }

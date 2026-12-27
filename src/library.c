@@ -19,7 +19,7 @@ HF_MOD_EXPORT int hellforge_mod_init(const HfApi* api, HfMod* mod)
     if (!build || strcmp(build, HF_MAPPINGS_BUILD) != 0)
         return 1;
 
-    api->log(mod, "Helldivers Extension Framework 0.1.0 / SDK %u", api->version);
+    api->log(mod, "Helldivers Extension Framework 0.1.1 / SDK %u", api->version);
     if (!HefEditorInit(api, mod)) return 1;
     HefWarInit(api,mod);
     HefContentInit(api,mod);

@@ -1,4 +1,4 @@
-# HEF 0.1.0 C API
+# HEF 0.1.1 C API
 
 [Setup and discovery](DEVELOPERS.md) · [Build the examples](../examples/README.md) · [Limits](LIMITS.md)
 
@@ -102,3 +102,7 @@ int (*hold_remote_primary)(uint64_t owner,int hold);
 ```c
 int (*replace_stratagem)(uint64_t owner,uint32_t base,uint32_t replacement);
 ```
+
+## Weapon customization and armor
+
+See [attachment registration and fallback](ATTACHMENTS.md) and [armor passive replacement](PASSIVES.md) for API calls, examples and multiplayer behavior.

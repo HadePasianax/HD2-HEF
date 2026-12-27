@@ -1,4 +1,4 @@
-# Capacity and performance in HEF 0.1.0
+# Capacity and performance in HEF 0.1.1
 
 These are shared ceilings across mods. HEF grows content tables as needed. A table slot is a record managed by HEF. Adding another rule uses the existing framework hooks. These numbers describe HEF storage, not HellForge's hook capacity.
 

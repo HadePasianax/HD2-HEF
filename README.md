@@ -2,9 +2,11 @@
 
 **[GNU General Public License v3.0 (GPL-3.0)](LICENSE)** applies to HEF, Content Filtering Lab, Status Lab and the training example. See [third-party notices](THIRD-PARTY-NOTICES.md) for bundled components.
 
-HEF 0.1.0 gives HellForge mods a shared way to add effects, update the Galactic War interface, work with local samples and change which items or missions players can select.
+[Weapon attachments](docs/ATTACHMENTS.md) and [armor passive replacement](docs/PASSIVES.md) are available to mod authors in this release.
 
-**[Download HEF 0.1.0](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HD2-HEF-0.1.0.zip)** · [Developer guide](docs/DEVELOPERS.md) · [Report an issue](https://github.com/HadePasianax/HD2-HEF/issues)
+HEF 0.1.1 gives HellForge mods a shared way to add effects, update the Galactic War interface, work with local samples and change which items or missions players can select.
+
+**[Download HEF 0.1.1](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.1/HD2-HEF-0.1.1.zip)** · [Developer guide](docs/DEVELOPERS.md) · [Report an issue](https://github.com/HadePasianax/HD2-HEF/issues)
 
 ## For players
 
@@ -36,24 +38,25 @@ To uninstall, switch back to standard equipment, close the game and disable depe
 
 ## Troubleshooting
 
-Check the latest session's `game/mod-hade.hef.log` for `Helldivers Extension Framework 0.1.0`. If missing, check the mod loader log for duplicate copies or a build mismatch. For filtering problems, set `content=1` under `[diagnostics]` in `hef.ini` and restart. Restore it to zero after testing. Report the versions, host or guest role, exact steps, and relevant log lines with account IDs and local paths removed.
+Check the latest session's `game/mod-hade.hef.log` for `Helldivers Extension Framework 0.1.1`. If missing, check the mod loader log for duplicate copies or a build mismatch. For filtering problems, set `content=1` under `[diagnostics]` in `hef.ini` and restart. Restore it to zero after testing. Report the versions, host or guest role, exact steps, and relevant log lines with account IDs and local paths removed.
 
 ## For mod developers
 
 Start with [the developer guide](docs/DEVELOPERS.md), [all 53 API calls](docs/API.md) or [the runnable training mod](examples/README.md). The source tree includes two full development labs.
 
-- [Content Filtering Lab](examples/content-lab/README.md) demonstrates a reusable F1 overlay, weapon and stratagem replacement, selection persistence, outfit, booster and pattern filters, mission rules and squad synchronization.
+- [Attachment Lab](examples/attachment-lab/README.md) demonstrates optics, grips, muzzles, magazines and automatic fallback.
+- [Content Filtering Lab](examples/content-lab/README.md) demonstrates a reusable F1 overlay, weapon and stratagem replacement, selection persistence, outfit, booster and pattern filters, mission rules, armor passive replacement and squad synchronization.
 - [Status Lab](examples/status-lab/README.md) demonstrates Frostbite, incendiary wire, grenade impacts, sample controls, dispatches and a planet-specific movement bonus.
 
-[Download Content Filtering Lab dev.60 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Content-Filtering-Lab-0.1.0-dev.60.zip) · [Download Status Lab dev.49 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Status-Lab-0.1.0-dev.49.zip)
+[Download Attachment Lab dev.5 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.1/HEF-Attachment-Lab-0.1.0-dev.5.zip) · [Download Content Filtering Lab dev.61 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.1/HEF-Content-Filtering-Lab-0.1.0-dev.61.zip) · [Download Status Lab dev.49 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.1/HEF-Status-Lab-0.1.0-dev.49.zip)
 
-Install HEF 0.1.0 separately. Import the desired lab ZIP into HellForge, enable both mods and restart.
+Install HEF 0.1.1 separately. Import the desired lab ZIP into HellForge, enable both mods and restart.
 
 The labs are optional developer tools. They can alter loadouts, sample balances and mission gameplay. Keep them out of regular player installations.
 
 ## Building and licensing
 
-From the source root on Windows, run `./scripts/build.ps1 -Zig C:/path/to/zig.exe` in PowerShell. The release uses Zig 0.17.0 targeting Windows x64 and the included SDK 20 headers. Run `python scripts/package.py` to create the installable ZIP in `dist`.
+From the source root on Windows, run `./scripts/build.ps1 -Zig C:/path/to/zig.exe` in PowerShell. The release uses Zig 0.17.0 targeting Windows x64 and the included SDK 20 headers. Run `./examples/build.ps1` with the same Zig path, then `python scripts/package.py` to create all four ZIPs in `dist`.
 
 See [LICENSE](LICENSE) and [third-party notices](THIRD-PARTY-NOTICES.md) for the GPL-3.0 framework, Explosives Library attribution and bundled SDK terms.
 

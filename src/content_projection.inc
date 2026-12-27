@@ -110,7 +110,7 @@ static int content_image_valid(const ContentImage *in){
  CONTENT_TABLES(CHECK_OWNER)
 #undef CHECK_OWNER
  for(unsigned i=0;i<in->n_claims;i++){
-  Claim c=in->claims[i];if(!c.id||!c.kind||c.kind>11||(c.kind==10&&c.id>255))return 0;
+  Claim c=in->claims[i];if(!c.id||!c.kind||c.kind>PASSIVE_CLAIM||(c.kind==PASSIVE_CLAIM&&!passive_valid(c.id))||(c.kind==10&&c.id>255))return 0;
  }
  for(unsigned i=0;i<in->n_condition_flags;i++)if(!in->condition_flags[i].key)return 0;
  for(unsigned i=0;i<in->n_equipment_links;i++){

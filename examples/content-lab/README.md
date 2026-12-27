@@ -1,14 +1,14 @@
-# Content Filtering Lab · dev.60
+# Content Filtering Lab · dev.61
 
 **[GNU General Public License v3.0 (GPL-3.0)](../../LICENSE)** applies to HEF, Content Filtering Lab, Status Lab and the training example. See [third-party notices](../../THIRD-PARTY-NOTICES.md) for bundled components.
 
-[Download Content Filtering Lab dev.60 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HEF-Content-Filtering-Lab-0.1.0-dev.60.zip) · [Required HEF 0.1.0 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.0/HD2-HEF-0.1.0.zip)
+[Download Content Filtering Lab dev.61 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.1/HEF-Content-Filtering-Lab-0.1.0-dev.61.zip) · [Required HEF 0.1.1 ZIP](https://github.com/HadePasianax/HD2-HEF/releases/download/v0.1.1/HD2-HEF-0.1.1.zip)
 
 Import both ZIPs separately in HellForge, enable both mods and restart. Skip compilation when using the downloads.
 
 ## Building from source and testing
 
-This is the full F1 test mod for HEF 0.1.0. [Build from the repository root](../README.md) and install only `build/hade.hef-content-lab` alongside HEF for this test. Keep a backup of your loadout. This lab registers new items and installs conditional rules automatically. F1 opens the menu on the ship.
+This is the full F1 test mod for HEF 0.1.1. [Build from the repository root](../README.md) and install only `build/hade.hef-content-lab` alongside HEF for this test. Keep a backup of your loadout. This lab registers new items and installs conditional rules automatically. F1 opens the menu on the ship.
 
 ## Read the code in this order
 
@@ -25,3 +25,7 @@ This is the full F1 test mod for HEF 0.1.0. [Build from the repository root](../
 - Compare [layout, city and Commando filters](../../docs/MISSIONS.md) separately. Check generation and live modes on the same board.
 
 Restore Standard and turn off replacements before disabling CFL. Close the game before changing its saved preferences.
+
+## Armor passive replacement
+
+Equip Advanced Filtration armor. Use F1 on the ship to switch Advanced Filtration to Engineering Kit. Reopen the Armory and check grenade capacity on deployment. Toggle it off to restore the original passive. In co-op enable squad filtering on both machines and use the host’s toggle.

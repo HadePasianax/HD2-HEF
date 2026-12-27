@@ -119,5 +119,8 @@ typedef struct HefContentApi {
     Active local mission-loadout drafts swap and restore through native commit
     when its build-validated hook is available. No in-mission entity replacement. */
  int (*replace_stratagem)(uint64_t owner,uint32_t base,uint32_t replacement);
+ /* Armor only. Disable with enabled=0. Query returns the effective ID. */
+ int (*replace_passive)(uint64_t owner,uint32_t source,uint32_t target,int enabled);
+ uint32_t (*effective_passive)(uint32_t source);
 } HefContentApi;
 typedef const HefContentApi* (*HefGetContentApi)(uint32_t);

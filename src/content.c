@@ -278,10 +278,18 @@ static int equip_replacement(uint64_t who,uint32_t base){
  return 0;
 }
 #include "content_rules.inc"
+#include "attachments.inc"
 #include "content_skins.inc"
 #include "content_missions.inc"
+/* Claims 1..11 are reserved for the other filtering systems. */
+#define PASSIVE_CLAIM 12u
+static int passive_supported(uint32_t id){return id<42&&id!=17&&id!=19;}
+static int passive_valid(uint32_t id){
+ return passive_supported(id>>8)&&passive_supported(id&255)&&(id>>8)!=(id&255);
+}
 #include "content_sync.inc"
-static HefContentApi service={sizeof service,HEF_CONTENT_ABI,synced_hide,synced_release,hidden,synced_replace_weapon,synced_link_selected,synced_equip_replacement,synced_link_equipped,synced_link_equipped_pair,synced_set_rule,synced_remove_rule,synced_set_condition_flag,equipped_kits,find_kit,find_kits,skin_test_targets,find_skins,synced_hide_mission,synced_hide_layout,mission_catalogue,synced_hide_operation,operation_catalogue,synced_set_operation_mode,synced_set_layout_fallbacks,synced_set_operation_fallbacks,content_sync_policy,content_sync_status,hold_remote_primary,synced_replace_stratagem};
+#include "content_passives.inc"
+static HefContentApi service={sizeof service,HEF_CONTENT_ABI,synced_hide,synced_release,hidden,synced_replace_weapon,synced_link_selected,synced_equip_replacement,synced_link_equipped,synced_link_equipped_pair,synced_set_rule,synced_remove_rule,synced_set_condition_flag,equipped_kits,find_kit,find_kits,skin_test_targets,find_skins,synced_hide_mission,synced_hide_layout,mission_catalogue,synced_hide_operation,operation_catalogue,synced_set_operation_mode,synced_set_layout_fallbacks,synced_set_operation_fallbacks,content_sync_policy,content_sync_status,hold_remote_primary,synced_replace_stratagem,replace_passive,effective_passive};
 HF_MOD_EXPORT const HefContentApi* hef_get_content_api(uint32_t abi){return abi==HEF_CONTENT_ABI&&hooks_ready?&service:NULL;}
 
 /* 1751636..175165A constructs primary/secondary/throwable at 0/60/C0.
@@ -498,11 +506,13 @@ void HefContentTick(void){
  int on_ship=api->game_state(content_owner)==HF_STATE_SHIP;
  if(!on_ship){picker_cache_clear();loadout_context=failed_panel=0;loadout_local_slot=UINT32_MAX;editing_loadout=0;draft_armor=0;}
  content_sync_tick();
+ passive_tick();
  if(pending_equip!=HF_ITEM_AR23_LIBERATOR)fallback_from=0;
  if(!on_ship){
   if(fallback_from)pending_equip=0;
   explicit_aux[0]=explicit_aux[1]=0;aux_from[0]=aux_from[1]=0;fallback_from=held_primary=native_budget=0;trace_step=6;
  }else trace_tick();
+ if(on_ship&&!editing_loadout)att_tick();
  if(on_ship&&loadout_tick())goto after_equip;
  if((pending_equip||aux_from[0]||aux_from[1]||explicit_aux[0]||explicit_aux[1])&&on_ship){
   HfProfile *profile=hf_global_Profile(content_owner);
