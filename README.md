@@ -25,6 +25,8 @@ HEF alone has no test menu; refer to the example lab mods. Neither testing lab i
 | Dispatches and planet effects | Publish a message under Z or show a planet modifier under C and apply it during missions. |
 | Local sample inventory | Check the player's balance and spend samples on a mod upgrade. |
 | Equipment and operation filters | Swap a weapon variant, hide a conflicting stratagem or restrict mission layouts. |
+| Passives | Swap an armor passive for another globally. |
+| Attachment handling | Expands the add_attachment function within Hellforge to render the attachments in the customization menu. |
 
 ## Multiplayer
 
